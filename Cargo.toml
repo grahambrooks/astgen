@@ -6,7 +6,6 @@ rust-version = "1.100.1"
 build = "build.rs"
 readme = "README.md"
 repository = "https://github.com/grahambrooks/astgen"
-homepage = "https://github.com/grahambrooks/astgen"
 license = "MIT"
 
 [dependencies]
